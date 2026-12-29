@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analysing food delivery orders and revenue.
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Key Metrics
 - Total Orders
