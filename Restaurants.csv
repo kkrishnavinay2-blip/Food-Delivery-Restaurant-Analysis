@@ -1,0 +1,101 @@
+﻿restaurant_id,restaurant_name,city,cuisine,restaurant_rating,avg_prep_time_min
+R001,Biryani House 001,Hyderabad,Biryani,3.5,30
+R002,Cafe House 002,Bengaluru,Cafe,4.4,32
+R003,Chinese House 003,Chennai,Chinese,3.4,14
+R004,Cafe House 004,Mumbai,Cafe,3.9,30
+R005,Pizza House 005,Pune,Pizza,3.6,15
+R006,Chinese House 006,Hyderabad,Chinese,4.4,20
+R007,Pizza House 007,Bengaluru,Pizza,4.5,27
+R008,North Indian House 008,Chennai,North Indian,3.6,22
+R009,Street Food House 009,Mumbai,Street Food,3.6,25
+R010,Fast Food House 010,Pune,Fast Food,4.0,31
+R011,Biryani House 011,Hyderabad,Biryani,3.7,30
+R012,South Indian House 012,Bengaluru,South Indian,3.9,35
+R013,Seafood House 013,Chennai,Seafood,3.8,30
+R014,Chinese House 014,Mumbai,Chinese,4.2,23
+R015,Pizza House 015,Pune,Pizza,4.2,15
+R016,Pizza House 016,Hyderabad,Pizza,3.8,29
+R017,Cafe House 017,Bengaluru,Cafe,3.6,19
+R018,South Indian House 018,Chennai,South Indian,4.5,23
+R019,Chinese House 019,Mumbai,Chinese,3.6,15
+R020,South Indian House 020,Pune,South Indian,4.3,17
+R021,Pizza House 021,Hyderabad,Pizza,4.2,22
+R022,Pizza House 022,Bengaluru,Pizza,4.1,31
+R023,Fast Food House 023,Chennai,Fast Food,4.1,21
+R024,North Indian House 024,Mumbai,North Indian,4.1,28
+R025,Chinese House 025,Pune,Chinese,4.0,16
+R026,Fast Food House 026,Hyderabad,Fast Food,4.3,30
+R027,Cafe House 027,Bengaluru,Cafe,3.9,28
+R028,North Indian House 028,Chennai,North Indian,3.7,23
+R029,Street Food House 029,Mumbai,Street Food,4.7,15
+R030,Cafe House 030,Pune,Cafe,4.4,28
+R031,Pizza House 031,Hyderabad,Pizza,3.8,25
+R032,Chinese House 032,Bengaluru,Chinese,4.3,27
+R033,South Indian House 033,Chennai,South Indian,4.4,25
+R034,Pizza House 034,Mumbai,Pizza,3.8,12
+R035,Fast Food House 035,Pune,Fast Food,3.9,17
+R036,Pizza House 036,Hyderabad,Pizza,3.5,32
+R037,Pizza House 037,Bengaluru,Pizza,4.2,13
+R038,Fast Food House 038,Chennai,Fast Food,4.3,19
+R039,Street Food House 039,Mumbai,Street Food,4.1,25
+R040,Fast Food House 040,Pune,Fast Food,3.9,27
+R041,North Indian House 041,Hyderabad,North Indian,3.7,31
+R042,Cafe House 042,Bengaluru,Cafe,3.8,12
+R043,Seafood House 043,Chennai,Seafood,4.2,29
+R044,Cafe House 044,Mumbai,Cafe,4.0,15
+R045,Fast Food House 045,Pune,Fast Food,4.2,15
+R046,North Indian House 046,Hyderabad,North Indian,4.0,22
+R047,North Indian House 047,Bengaluru,North Indian,4.0,19
+R048,Seafood House 048,Chennai,Seafood,3.3,20
+R049,Chinese House 049,Mumbai,Chinese,3.6,14
+R050,Cafe House 050,Pune,Cafe,3.6,33
+R051,North Indian House 051,Hyderabad,North Indian,4.6,18
+R052,North Indian House 052,Bengaluru,North Indian,4.3,30
+R053,Seafood House 053,Chennai,Seafood,3.9,22
+R054,Street Food House 054,Mumbai,Street Food,3.8,14
+R055,North Indian House 055,Pune,North Indian,3.2,22
+R056,Fast Food House 056,Hyderabad,Fast Food,4.1,19
+R057,Chinese House 057,Bengaluru,Chinese,3.3,16
+R058,South Indian House 058,Chennai,South Indian,3.8,30
+R059,Pizza House 059,Mumbai,Pizza,4.0,22
+R060,North Indian House 060,Pune,North Indian,3.9,26
+R061,Chinese House 061,Hyderabad,Chinese,4.1,14
+R062,Pizza House 062,Bengaluru,Pizza,4.6,12
+R063,South Indian House 063,Chennai,South Indian,4.2,19
+R064,Cafe House 064,Mumbai,Cafe,3.5,14
+R065,Chinese House 065,Pune,Chinese,3.6,16
+R066,Pizza House 066,Hyderabad,Pizza,3.4,25
+R067,Chinese House 067,Bengaluru,Chinese,3.9,26
+R068,South Indian House 068,Chennai,South Indian,3.5,35
+R069,Chinese House 069,Mumbai,Chinese,4.4,30
+R070,South Indian House 070,Pune,South Indian,5.0,23
+R071,North Indian House 071,Hyderabad,North Indian,3.6,34
+R072,Chinese House 072,Bengaluru,Chinese,4.1,23
+R073,Fast Food House 073,Chennai,Fast Food,3.8,19
+R074,Fast Food House 074,Mumbai,Fast Food,3.9,22
+R075,Cafe House 075,Pune,Cafe,4.1,31
+R076,Chinese House 076,Hyderabad,Chinese,3.5,15
+R077,North Indian House 077,Bengaluru,North Indian,3.8,14
+R078,South Indian House 078,Chennai,South Indian,4.1,18
+R079,Cafe House 079,Mumbai,Cafe,4.1,29
+R080,South Indian House 080,Pune,South Indian,3.8,14
+R081,Pizza House 081,Hyderabad,Pizza,3.6,17
+R082,South Indian House 082,Bengaluru,South Indian,5.0,25
+R083,Chinese House 083,Chennai,Chinese,4.4,31
+R084,Fast Food House 084,Mumbai,Fast Food,4.4,19
+R085,Pizza House 085,Pune,Pizza,3.9,18
+R086,Pizza House 086,Hyderabad,Pizza,3.7,18
+R087,North Indian House 087,Bengaluru,North Indian,3.8,15
+R088,Chinese House 088,Chennai,Chinese,3.4,22
+R089,Street Food House 089,Mumbai,Street Food,4.7,33
+R090,Fast Food House 090,Pune,Fast Food,3.9,33
+R091,Biryani House 091,Hyderabad,Biryani,4.6,24
+R092,South Indian House 092,Bengaluru,South Indian,3.8,30
+R093,North Indian House 093,Chennai,North Indian,4.2,20
+R094,Cafe House 094,Mumbai,Cafe,4.1,29
+R095,North Indian House 095,Pune,North Indian,3.4,34
+R096,Biryani House 096,Hyderabad,Biryani,4.8,14
+R097,Fast Food House 097,Bengaluru,Fast Food,3.8,15
+R098,Chinese House 098,Chennai,Chinese,3.5,26
+R099,North Indian House 099,Mumbai,North Indian,4.3,19
+R100,South Indian House 100,Pune,South Indian,4.0,35
