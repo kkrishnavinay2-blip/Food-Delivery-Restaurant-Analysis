@@ -1,5 +1,4 @@
 # Food-Delivery-Restaurant-Analysis
-# Food Delivery Restaurant Analysis
 
 An interactive Power BI dashboard analysing food delivery orders and revenue.
 
